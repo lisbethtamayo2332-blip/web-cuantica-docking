@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Predicción Ligando–Proteína</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Predicción de Interacción Ligando–Proteína</h1>
+
+  <p>
+  Esta plataforma web permite preparar y enviar datos estructurales
+  para la predicción de interacción ligando–proteína mediante
+  modelos computacionales y aprendizaje automático.
+  </p>
+
+  <h2>1. Cargar estructura de proteína</h2>
+  <input type="file" accept=".pdb">
+
+  <h2>2. Cargar estructura de ligando</h2>
+  <input type="file" accept=".sdf,.mol2">
+
+  <h2>3. Ejecutar análisis computacional</h2>
+  <button onclick="ejecutar()">Ejecutar predicción</button>
+
+  <p id="estado"></p>
+
+  <hr>
+
+  <h2>Fundamento computacional</h2>
+  <p>
+  La predicción de sitios de unión se realiza mediante modelos de
+  aprendizaje automático entrenados con complejos proteína–ligando
+  y funciones de energía derivadas de principios de química cuántica.
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
